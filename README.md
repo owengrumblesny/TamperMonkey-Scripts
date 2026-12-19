@@ -13,3 +13,4 @@
 - [Gmail Spy Stop 128 Deletion(READ COMMENTS IN CODE)](scripts/128-day-email-delete-stop-spying-read-comments.js)
 - [Auto Redircet Blocker (bad things can happen ikywim)](scripts/auto-redirect-blocker.js)
 - [Link Grabber (read comments)](scripts/link-grabber-for-all-sites-read-comments.js)
+- [Spotify Enhancer](scripts/spotify-enhancer.js)
